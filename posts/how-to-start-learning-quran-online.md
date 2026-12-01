@@ -34,7 +34,7 @@ Review what you learned after each lesson. Ask your teacher to explain any corre
 
 ## Find an online Quran class that suits you
 
-MH Online Quran Academy offers online Quran learning options for children and adults. Explore our [online Quran classes](/) to learn more about available courses and ask about a suitable starting level.
+Al Madina Tarteel Online Quran Academy offers online Quran learning options for children and adults. Explore our [online Quran classes](/) to learn more about available courses and ask about a suitable starting level.
 
 ## Frequently asked questions
 
